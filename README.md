@@ -824,3 +824,5 @@ El trabajo debe demostrar que el estudiante puede:
 - Renderizar listados dinámicos.
 - Crear una página de detalle usando un `id`.
 - Separar la interfaz en componentes reutilizables.
+# maimo-prog3-2026-tpNextTmdb-giuliodori
+# maimo-prog3-2026-tpNextTmdb-giuliodori
